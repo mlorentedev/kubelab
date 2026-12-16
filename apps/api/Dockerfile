@@ -29,7 +29,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
 # Runtime Stage - using minimal alpine
 # Pin a supported release: 3.18 reached EOL (no security updates -> Trivy
 # HIGH/CRITICAL on patched-elsewhere CVEs). 3.24 is the current stable.
-FROM alpine:3.24 AS runtime
+FROM alpine:3.25 AS runtime
 
 WORKDIR /app
 
