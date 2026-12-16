@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/mlorentedev/kubelab/compare/console-v1.0.0...console-v1.0.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** bump node from `5df7998` to `0042e17` in /apps/console ([#3667](https://github.com/mlorentedev/kubelab/issues/3667)) ([123a673](https://github.com/mlorentedev/kubelab/commit/123a673569951cb9e506ecbb3837367092b89d32))
+
 ## 1.0.0 (2026-11-14)
 
 
