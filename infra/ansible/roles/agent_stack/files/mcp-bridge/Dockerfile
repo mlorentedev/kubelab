@@ -4,7 +4,7 @@
 # mcpo publishes no version tags, only `main`, `latest` and `git-<sha>`. Pinned
 # as `main@<digest>`, the digest is what is pulled and Dependabot bumps it when
 # `main` moves (same digest as git-788ff92, mcpo 0.0.20).
-FROM ghcr.io/open-webui/mcpo:main@sha256:ad9bb617e57476c0e78b37e0b83a657e70b0760f40ff53cb9eec1c864e565bd2
+FROM ghcr.io/open-webui/mcpo:main@sha256:325fd1f6638c8f92af9017da51632f677b80f69229db678ad67e0651b8748583
 
 WORKDIR /opt/mcp-bridge
 # The filesystem server from the committed lockfile, with no install scripts:
