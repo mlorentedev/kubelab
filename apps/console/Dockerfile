@@ -5,7 +5,7 @@
 # TARGETARCH. The output is static files, identical for every architecture, so BuildKit runs
 # the stage once and both platforms copy the same dist/. An ARG in scope is part of every
 # RUN's cache key: declaring them made `web`'s build run once per target (#376 there).
-FROM --platform=$BUILDPLATFORM node:26-bookworm-slim@sha256:0042e17d232a87a2cd485be1da7900fca4d10a4ad11b29e9285da1d2e54798c9 AS build
+FROM --platform=$BUILDPLATFORM node:26-bookworm-slim@sha256:91800df00693b328158b9ed5ed77eb28d63afdba500fed37789eed57dc17e214 AS build
 
 WORKDIR /app
 RUN chown node:node /app
